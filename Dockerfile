@@ -1,4 +1,4 @@
-FROM mcr.microsoft.com/dotnet/sdk:10.0 AS build
+FROM mcr.microsoft.com/dotnet/sdk:11.0 AS build
 WORKDIR /source
 COPY NuGet.Config ./
 COPY src/Fieldnotes/Fieldnotes.csproj src/Fieldnotes/
